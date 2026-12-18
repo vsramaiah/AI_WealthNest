@@ -1,0 +1,13 @@
+{
+  "exportedAt": "2026-01-01T00:00:00.000Z",
+  "wealthNestData": {
+    "masters": {
+      "mf": [{"id":"test-fund","fundName":"Sample Fund","folioNumber":"1234","investmentType":"SIP","sipStartDate":"2026-01-10","sipDueDate":10,"sipAmount":1000,"status":"ACTIVE"}],
+      "fd": [], "rd": [], "lic": [], "ppf": []
+    },
+    "transactions": [
+      {"id":"test-stock","category":"stocks","rawData":{"tradeDate":"2026-01-05","txnType":"BUY","ticker":"SAMPLE","quantity":2,"pricePerShare":100,"charges":1},"calculated":{"totalAmount":201}},
+      {"id":"test-sip","category":"mf","rawData":{"masterId":"test-fund","date":"2026-01-10","txnType":"SIP","amount":1000,"nav":10}}
+    ]
+  }
+}

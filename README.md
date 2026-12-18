@@ -1,241 +1,71 @@
 # WealthNest
 
-WealthNest is a mobile-first personal finance and investment tracking app built with React + Vite.
+**Track. Invest. Grow.** WealthNest is a local-first personal investment tracker by VISIRA. It is a manually updated Progressive Web App (PWA) built with vanilla HTML, CSS, and JavaScript modules. It does not connect to banks, execute trades, fetch live prices, or sync data between devices.
 
-It supports:
-- portfolio tracking
-- transaction entry and review
-- mutual fund SIP reminders
-- local backup/restore
-- installable PWA behavior
-- GitHub Pages deployment
-- PWABuilder packaging for Android
+## Features
 
-## Tech Stack
+- Track investments across Stocks, Mutual Fund, Gold / Silver, Fixed Deposit, Recurring Deposit, PPF, EPFO, NPS, Bonds, LIC, Crypto, and Real Estate.
+- Record transactions, review holdings and portfolio groups, and filter transaction history.
+- Create reminders for due dates. Reminders appear inside the app and do not create transactions or send background notifications.
+- Back up and restore local JSON data, and export transaction history as CSV.
+- Optional app lock provides a privacy screen; it does not encrypt stored data.
+- Install the PWA and use its cached app shell offline after the first successful load.
 
-- React
-- Vite
-- React Router
-- Tailwind CSS
-- `vite-plugin-pwa`
+## Run locally
 
-## Main Folders
+Serve this folder over localhost; do not open the HTML file directly. On Windows, run:
 
-- [`src`](./src): app source code
-- [`public`](./public): icons and static assets
-- [`.github`](./.github): GitHub Actions workflow for Pages deployment
-
-## Main Files
-
-- [`package.json`](./package.json): dependencies and scripts
-- [`vite.config.js`](./vite.config.js): Vite build config, GitHub Pages base, PWA manifest
-- [`index.html`](./index.html): HTML entry and mobile install metadata
-- [`src/main.jsx`](./src/main.jsx): React entry point
-- [`src/App.jsx`](./src/App.jsx): app routes
-- [`src/components/AppLayout.jsx`](./src/components/AppLayout.jsx): global shell with header, content, bottom navigation
-- [`src/styles.css`](./src/styles.css): global styles and theme utilities
-
-## Main Pages
-
-- [`src/pages/Home.jsx`](./src/pages/Home.jsx)
-- [`src/pages/Portfolio.jsx`](./src/pages/Portfolio.jsx)
-- [`src/pages/AddTransaction.jsx`](./src/pages/AddTransaction.jsx)
-- [`src/pages/Transactions.jsx`](./src/pages/Transactions.jsx)
-- [`src/pages/TransactionDetails.jsx`](./src/pages/TransactionDetails.jsx)
-- [`src/pages/Settings.jsx`](./src/pages/Settings.jsx)
-
-## Main Logic Files
-
-- [`src/utils/transactionEngine.js`](./src/utils/transactionEngine.js)
-- [`src/utils/storage.js`](./src/utils/storage.js)
-- [`src/utils/portfolioSummary.js`](./src/utils/portfolioSummary.js)
-- [`src/utils/transactionSchemas.js`](./src/utils/transactionSchemas.js)
-- [`src/utils/otherInvestments.js`](./src/utils/otherInvestments.js)
-- [`src/utils/mutualFunds.js`](./src/utils/mutualFunds.js)
-- [`src/utils/reminders.js`](./src/utils/reminders.js)
-- [`src/utils/calendarEvents.js`](./src/utils/calendarEvents.js)
-
-## App Flow
-
-If you want to understand the app quickly, start here:
-
-1. [`src/main.jsx`](./src/main.jsx)
-2. [`src/App.jsx`](./src/App.jsx)
-3. [`src/components/AppLayout.jsx`](./src/components/AppLayout.jsx)
-
-That gives you:
-- app entry
-- route setup
-- layout structure
-
-## Local Development
-
-Install dependencies:
-
-```bash
-npm install
+```powershell
+.\serve-wealthnest.ps1
 ```
 
-Run locally:
+Or use Python:
 
-```bash
-npm run dev
+```sh
+python -m http.server 8766
 ```
 
-Build production output:
+Then open `http://localhost:8766` (or the URL printed by the Windows server script). PWA installation and service workers require localhost or HTTPS.
 
-```bash
-npm run build
+## Project structure
+
+- `index.html` — PWA entry point.
+- `wealthnest-app.html` — app shell, styles, and screen containers.
+- `offline.html` — offline fallback page.
+- `js/app.js` — UI rendering, navigation, event handling, and local app state.
+- `js/icons.js` — shared inline SVG icon registry and brand mark.
+- `js/calculations.js`, `js/category-fields.js`, `js/reminders.js` — calculation, form-field, and reminder utilities.
+- `js/backup.js`, `js/legacy-import.js`, `js/backup-folder.js`, `js/auto-backup.js` — backup, restore, export, and migration support.
+- `js/pwa.js`, `js/service-worker.js`, `service-worker.mjs` — install/update behavior, caching, and offline support.
+- `fonts/` — local font files; no remote font service is required.
+- `tests/` — Node.js built-in test suite.
+
+There is no React, Tailwind, or front-end bundler in this app. Runtime JavaScript modules are kept in `js/`.
+
+## Data, privacy, and backups
+
+App data is stored in browser local storage for the exact origin, including its hostname and port. Changing browser/device or clearing site data can remove access to that data. Download a JSON backup regularly and store it somewhere safe. Restoring replaces the current local data; export a backup first. CSV files are for reporting and cannot be restored into WealthNest.
+
+Backup JSON files can contain private financial information. Do not commit them to a public repository or include them in a GitHub Pages deployment. The PIN is not encryption, and downloaded backups are unencrypted. Local Auto Backup, when enabled, keeps a snapshot in the same browser only.
+
+## Valuations and projections
+
+Values and transactions are entered manually. A purchase without a separate current value uses its transaction amount as a placeholder. For sells and withdrawals, enter the relevant basis/value information requested by that category’s form. Stock basket charges are included in the basket calculation. Mutual Fund NAV and units can be entered or calculated from the available amount and the other supplied value.
+
+Fixed and recurring deposit projections use simple-interest assumptions. They are illustrations, not live account balances or guaranteed maturity values, and do not model compounding, taxes, or missed contributions.
+
+## Tests
+
+Run the automated suite with:
+
+```sh
+npm test
 ```
 
-Preview production build:
+The suite uses Node.js’s built-in test runner (`node --test`).
 
-```bash
-npm run preview
-```
+## GitHub Pages deployment
 
-## Deployment to GitHub Pages
+GitHub Pages must publish the static app files (`index.html`, `wealthnest-app.html`, `offline.html`, `manifest.webmanifest`, icons, `js/`, and `fonts/`). This app does not require `npm ci` or `npm run build`; the repository workflow should upload these static files as the Pages artifact. Never publish local backup JSON files.
 
-This project is configured for GitHub Pages using:
-
-- relative Vite base
-- `HashRouter`
-- GitHub Actions workflow
-
-Workflow file:
-
-- [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml)
-
-### Files/Folders to Upload to GitHub
-
-Upload these:
-
-- `.github`
-- `public`
-- `src`
-- `.gitignore`
-- `index.html`
-- `package.json`
-- `package-lock.json`
-- `vite.config.js`
-- `README.md`
-
-Do not upload:
-
-- `node_modules`
-- `dist`
-
-### GitHub Pages Steps
-
-1. Push the project to a GitHub repository
-2. Make sure the branch is `main`
-3. Open `Settings -> Pages`
-4. Set `Source` to `GitHub Actions`
-5. The workflow will deploy automatically on push
-6. After it succeeds, GitHub will provide the live Pages URL
-
-Example URL:
-
-```text
-https://yourusername.github.io/AI_WealthNest/
-```
-
-## PWA / Installable App
-
-This app is already configured as a PWA.
-
-PWA-related setup is in:
-
-- [`vite.config.js`](./vite.config.js)
-- [`public/pwa-192.png`](./public/pwa-192.png)
-- [`public/pwa-512.png`](./public/pwa-512.png)
-- [`public/apple-touch-icon.png`](./public/apple-touch-icon.png)
-
-### Install on Mobile
-
-After the app is deployed to HTTPS:
-
-- Android Chrome: choose `Install app` or `Add to Home screen`
-- iPhone Safari: choose `Share -> Add to Home Screen`
-
-## PWABuilder to Generate Android Package
-
-If you want an Android package:
-
-1. Deploy the app to GitHub Pages
-2. Open the live URL
-3. Go to [PWABuilder](https://www.pwabuilder.com/)
-4. Paste the deployed app URL
-5. Click `Download Test Package`
-6. Choose Android output
-
-Note:
-- PWABuilder uses the live hosted PWA
-- it does not package the local folder directly
-
-## Data Storage
-
-The app uses browser `localStorage`.
-
-Important behavior:
-- data is stored per browser/device
-- installed PWA data is still local to that device
-- there is no cloud sync by default
-- clearing browser/site data removes local records unless backed up
-
-## Backup and Restore
-
-Main files:
-
-- [`src/utils/dataPortability.js`](./src/utils/dataPortability.js)
-- [`src/pages/Settings.jsx`](./src/pages/Settings.jsx)
-
-Features:
-- export JSON backup
-- restore valid WealthNest backup
-- export transactions CSV
-
-## Notes About Current UX/Data Model
-
-- `FD`, `RD`, and `LIC` are stored as master records, so they do not appear in the Transactions page
-- those master records are surfaced in Portfolio, reminders, and calendar-related views
-- `PPF` portfolio summary uses latest balance per account rather than summing all running balances
-
-## Bottom Navigation
-
-Bottom navigation is fixed to the bottom of the app shell.
-
-Relevant files:
-
-- [`src/components/BottomNav.jsx`](./src/components/BottomNav.jsx)
-- [`src/components/AppLayout.jsx`](./src/components/AppLayout.jsx)
-
-## Branding / Icons
-
-Main branding files:
-
-- [`src/components/BrandMark.jsx`](./src/components/BrandMark.jsx)
-- [`public/favicon.svg`](./public/favicon.svg)
-
-Category icon system:
-
-- [`src/components/CategoryVisuals.jsx`](./src/components/CategoryVisuals.jsx)
-
-Custom SVG-based categories currently kept:
-- `stocks`
-- `mf`
-- `goldSilver`
-- `crypto`
-
-## Ignore Rules
-
-Git ignore file:
-
-- [`.gitignore`](./.gitignore)
-
-Ignored by default:
-- `node_modules/`
-- `dist/`
-- `.env*`
-- editor folders
-- OS junk files
+After publishing an update, open the hosted site online once so the service worker can install the new assets. Close existing app tabs, then reopen the installed PWA to let it activate the updated cache.

@@ -1,0 +1,5087 @@
+{
+  "version": 1,
+  "name": "Investor",
+  "accounts": [],
+  "entries": [
+    {
+      "date": "2026-12-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 4000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Cams",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "7b6f60fc-c05c-4c82-b1b9-e3c1ac13a9ab",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 4000,
+      "fundFigures": {
+        "nav": 96.86,
+        "units": 41.3
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 4000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Cams",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "b9558ad9-c24f-470a-a184-565d9158c4aa",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 4000,
+      "fundFigures": {
+        "nav": 93.95,
+        "units": 42.57
+      }
+    },
+    {
+      "date": "2026-08-11",
+      "type": "Lumpsum",
+      "title": "MF",
+      "amount": 5000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Kfintech",
+        "fundName": "Quant Small Cap Fund Direct Plan Growth",
+        "folioNumber": "3056",
+        "charges": "0"
+      },
+      "id": "4b750e84-8af0-4952-b559-a6cae322a817",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 5000,
+      "fundFigures": {
+        "nav": 315.55,
+        "units": 15.84
+      }
+    },
+    {
+      "date": "2026-08-18",
+      "type": "Lumpsum",
+      "title": "MF",
+      "amount": 35000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Kfintech",
+        "fundName": "Quant Small Cap Fund Direct Plan Growth",
+        "folioNumber": "3056",
+        "charges": "0"
+      },
+      "id": "3a2da9f9-55f8-4728-a92e-428c1f0c1ec2",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 35000,
+      "fundFigures": {
+        "nav": 314.24,
+        "units": 111.37
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 3000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Kfintech",
+        "fundName": "Quant Small Cap Fund Direct Plan Growth",
+        "folioNumber": "3056",
+        "charges": "0"
+      },
+      "id": "bf449fc6-8f99-4306-8904-48b2845b5b63",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 3000,
+      "fundFigures": {
+        "nav": 323.47,
+        "units": 9.27
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 3000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Kfintech",
+        "fundName": "Quant Small Cap Fund Direct Plan Growth",
+        "folioNumber": "3056",
+        "charges": "0"
+      },
+      "id": "8b83f00c-943a-4992-ab75-450a472f2174",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 3000,
+      "fundFigures": {
+        "nav": 318.27,
+        "units": 9.43
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Kfintech",
+        "fundName": "Quant Small Cap Fund Direct Plan Growth",
+        "folioNumber": "3056",
+        "charges": "0"
+      },
+      "id": "988766eb-0ebc-4245-9254-1de1f88689ef",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 307.88,
+        "units": 6.5
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "Kfintech",
+        "fundName": "Quant Small Cap Fund Direct Plan Growth",
+        "folioNumber": "3056",
+        "charges": "0"
+      },
+      "id": "427c9a03-b2cf-4e2e-8dcd-80b4873b25f5",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 312.41,
+        "units": 6.4
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "HDFC Midcap Fund Direct Growth",
+        "folioNumber": "9272",
+        "charges": "0"
+      },
+      "id": "e97bf3a4-3696-4dfe-852b-98bf8ed7cec5",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 222.03,
+        "units": 9.01
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "HDFC Midcap Fund Direct Growth",
+        "folioNumber": "9272",
+        "charges": "0"
+      },
+      "id": "57a16335-bab4-4c4b-92f6-d42f9a2b0e69",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 226.04,
+        "units": 8.85
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "HDFC Midcap Fund Direct Growth",
+        "folioNumber": "9272",
+        "charges": "0"
+      },
+      "id": "f7c55a24-631c-46b8-8777-c29eec74821b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 233.53,
+        "units": 8.56
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Nifty Next 50 Index Fund Direct Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "0a819fe8-0c9d-4647-b665-4304d7fabac4",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 19.91,
+        "units": 100.45
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Nifty Next 50 Index Fund Direct Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "a592c10d-e302-4220-bd16-467244e71879",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 20.49,
+        "units": 97.63
+      }
+    },
+    {
+      "date": "2023-10-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "83334f76-58e1-4e9d-a4e4-f07993f67ed1",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 133.6418,
+        "units": 3.741
+      }
+    },
+    {
+      "date": "2023-11-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "294a2780-01fb-4d05-bafa-e0f900e61ccc",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 130.0694,
+        "units": 3.844
+      }
+    },
+    {
+      "date": "2023-12-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "bec6da23-b731-4b46-bafe-c58198cd9920",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 138.8812,
+        "units": 3.6
+      }
+    },
+    {
+      "date": "2024-01-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "b7f809b1-55ee-446c-9fd5-928404b96f7b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 148.9515,
+        "units": 3.357
+      }
+    },
+    {
+      "date": "2024-02-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "41d23476-d973-4135-aa47-a5b3c10af8a1",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 148.6863,
+        "units": 3.363
+      }
+    },
+    {
+      "date": "2024-03-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "5480b4aa-839a-45de-afbf-243691cca6ea",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 153.2561,
+        "units": 3.262
+      }
+    },
+    {
+      "date": "2024-04-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "bda5d472-33a6-4db6-a4b1-b2060f4b5f5b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 153.9964,
+        "units": 3.247
+      }
+    },
+    {
+      "date": "2024-05-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "fabbd204-663a-4612-b587-47203d30acbe",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 155.3104,
+        "units": 3.219
+      }
+    },
+    {
+      "date": "2024-06-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "fd15ebb0-cd9a-43ec-9783-8aa8d7b427ed",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 160.0537,
+        "units": 3.124
+      }
+    },
+    {
+      "date": "2024-07-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "11e92b09-185a-4ef5-bab9-26ff37ae0e88",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 166.3475,
+        "units": 3.006
+      }
+    },
+    {
+      "date": "2024-08-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "b8fab091-c710-4a9b-bfc7-21af60fbbda9",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 172.4282,
+        "units": 2.9
+      }
+    },
+    {
+      "date": "2024-09-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "9cee4db4-bfbd-42ca-90f3-d9fcead60a2b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 174.6113,
+        "units": 2.863
+      }
+    },
+    {
+      "date": "2024-10-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "5b06782a-09e0-4ab3-9d40-de41a9356202",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 178.1478,
+        "units": 2.807
+      }
+    },
+    {
+      "date": "2024-11-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "e93943b2-0a23-4683-af0a-55aff2211a7f",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 165.8578,
+        "units": 3.015
+      }
+    },
+    {
+      "date": "2024-12-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "4a395479-5464-4d79-bd94-eeb3867536f5",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 167.8545,
+        "units": 2.979
+      }
+    },
+    {
+      "date": "2025-01-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "09e55a27-c920-4754-9efa-a0da8a776a73",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 164.142,
+        "units": 3.046
+      }
+    },
+    {
+      "date": "2025-02-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "01a9610c-0983-46fb-b17e-12d48edd4629",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 161.6828,
+        "units": 6.185
+      }
+    },
+    {
+      "date": "2025-03-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "accf4834-123c-4f09-971a-321a5836e9ac",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 153.2369,
+        "units": 6.526
+      }
+    },
+    {
+      "date": "2025-04-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "792ec8b2-bd7f-4147-a9ef-bf3ba32da233",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 161.6117,
+        "units": 6.187
+      }
+    },
+    {
+      "date": "2025-05-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "58df4c20-56f0-4e5e-814d-c8e1706fbfbf",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 168.6415,
+        "units": 5.929
+      }
+    },
+    {
+      "date": "2025-06-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "73d3b1fa-93b2-4154-96d2-f26bf6a5551c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 171.5306,
+        "units": 5.83
+      }
+    },
+    {
+      "date": "2025-07-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "512f297b-9404-48bd-b8c6-bcf02f868bc5",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 177.6823,
+        "units": 5.628
+      }
+    },
+    {
+      "date": "2025-08-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "0edcef16-019c-4e9f-b395-d42f78946eeb",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 171.2116,
+        "units": 5.84
+      }
+    },
+    {
+      "date": "2025-09-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "a4b88d88-aebd-47ab-93e5-493ccfd33dd2",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 171.8498,
+        "units": 5.819
+      }
+    },
+    {
+      "date": "2025-10-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "44eed39a-dd93-4f79-be60-516ae821101d",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 173.3163,
+        "units": 5.77
+      }
+    },
+    {
+      "date": "2025-11-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "abb5c75b-77e0-44bf-9d7b-cdc99cee37d4",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 179.9324,
+        "units": 5.557
+      }
+    },
+    {
+      "date": "2025-12-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "164ac93f-21fd-494e-8e37-11446bd7b078",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 182.9028,
+        "units": 5.467
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "ccfd921e-bd2a-45d2-af71-1a0709c1ee43",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 175.3493,
+        "units": 5.703
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "547bf487-9234-4544-8871-143c9efe313a",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 173.85,
+        "units": 5.75
+      }
+    },
+    {
+      "date": "2026-04-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "26088235-8618-467f-b711-c2ca517238ef",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 158.78,
+        "units": 6.3
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "9a4661e9-ae51-47b7-81c7-4de55194c028",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 168.62,
+        "units": 5.93
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "2c9a8fee-7873-420e-8349-4e57eddb1d15",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 163.71,
+        "units": 6.11
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "e73cd2ac-fde8-4605-999a-b6d1a917eb8d",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 168.59,
+        "units": 5.93
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "8f8024fc-4840-467c-917f-7ada441d5898",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 174.41,
+        "units": 5.73
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 5500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "417e17b4-d047-424c-9286-a266cac4b222",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 5500,
+      "fundFigures": {
+        "nav": 167.47,
+        "units": 32.83
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 5500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "2833",
+        "charges": "0"
+      },
+      "id": "ac36a6a7-1df2-4dfe-8f34-fa6b83bbf3b2",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 5500,
+      "fundFigures": {
+        "nav": 160.38,
+        "units": 34.29
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "4467",
+        "charges": "0"
+      },
+      "id": "e9676a93-ff6a-4b65-9a6f-6970a96ed799",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 158.58,
+        "units": 6.31
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 4000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "4467",
+        "charges": "0"
+      },
+      "id": "37364959-c2e2-4634-86e0-c352fe587ea1",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 4000,
+      "fundFigures": {
+        "nav": 176.34,
+        "units": 22.68
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 4000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "UTI Nifty 50 Index Fund Direct Growth",
+        "folioNumber": "4467",
+        "charges": "0"
+      },
+      "id": "21f3a478-e5f6-484f-b317-60f9eb09d6da",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 4000,
+      "fundFigures": {
+        "nav": 182.61,
+        "units": 21.9
+      }
+    },
+    {
+      "date": "2023-12-26",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "ab71f6e6-a299-4a06-b593-00165a2ff97b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 69.8354,
+        "units": 14.319
+      }
+    },
+    {
+      "date": "2024-02-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "8221eeee-8984-4e29-ad5f-364dd70f50f3",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 72.5346,
+        "units": 13.786
+      }
+    },
+    {
+      "date": "2024-03-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "b4a77f36-4760-470b-9bd4-d22db6d65ce8",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 75.431,
+        "units": 13.256
+      }
+    },
+    {
+      "date": "2024-04-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "af4c9f6b-5560-44cc-86d7-55df446cdb6c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 75.6672,
+        "units": 13.215
+      }
+    },
+    {
+      "date": "2024-05-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "54daf141-606d-4e28-857c-cfd7bb56e59a",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 77.5363,
+        "units": 12.897
+      }
+    },
+    {
+      "date": "2024-06-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "d479f0d4-f00e-4551-ad19-8c87c2575d78",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 79.3574,
+        "units": 12.601
+      }
+    },
+    {
+      "date": "2024-07-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "d1377680-0256-47e9-84f1-bf87c3d54986",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 82.5054,
+        "units": 12.12
+      }
+    },
+    {
+      "date": "2024-08-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "bd704147-333f-44f0-8670-293822f4749f",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 85.3407,
+        "units": 11.717
+      }
+    },
+    {
+      "date": "2024-09-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "34ef0b2f-f26a-4f66-9967-32ef381771f7",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 86.3868,
+        "units": 11.575
+      }
+    },
+    {
+      "date": "2024-10-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "361b8f0d-24bc-4f3d-8dfa-cc5267dc6c40",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 88.6465,
+        "units": 11.28
+      }
+    },
+    {
+      "date": "2024-11-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "4e1ee574-f59a-4c26-be22-7c414eebe5ef",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 85.7645,
+        "units": 11.659
+      }
+    },
+    {
+      "date": "2024-12-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "6467ca08-391b-4118-9735-b50dffef5531",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 87.2842,
+        "units": 11.456
+      }
+    },
+    {
+      "date": "2025-01-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "88912d38-70c0-448d-9bbe-688b11670270",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 87.9456,
+        "units": 11.37
+      }
+    },
+    {
+      "date": "2025-02-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "2e0dcd9b-b253-452b-9a74-6f370c9d4515",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 87.379,
+        "units": 11.444
+      }
+    },
+    {
+      "date": "2025-03-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "b3b8cc2d-4725-4a11-9534-f26be5a76130",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 82.891,
+        "units": 12.063
+      }
+    },
+    {
+      "date": "2025-04-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "f74782f4-a168-449d-94a6-2c81a8fc4c95",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 84.9643,
+        "units": 11.769
+      }
+    },
+    {
+      "date": "2025-05-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "454a2429-1ee3-4d96-8269-3aa62ac2ad81",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 87.9847,
+        "units": 22.73
+      }
+    },
+    {
+      "date": "2025-06-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "5bf14b24-c6e3-4819-8916-a1d46e1a1a56",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 89.9823,
+        "units": 22.225
+      }
+    },
+    {
+      "date": "2025-07-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "f27ec1f6-4562-438f-8cb3-dbbcd42a068c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 92.6786,
+        "units": 21.579
+      }
+    },
+    {
+      "date": "2025-08-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "edca66f1-ca91-4fd8-ad72-35eea9b65772",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 91.3302,
+        "units": 21.897
+      }
+    },
+    {
+      "date": "2025-09-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "1d6db450-69d2-4014-9320-f8117092b03b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 91.5207,
+        "units": 21.852
+      }
+    },
+    {
+      "date": "2025-10-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "d0e862b6-5c3f-4a61-905b-6024646cbb18",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 92.4742,
+        "units": 21.627
+      }
+    },
+    {
+      "date": "2025-11-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "68930b58-826a-4521-9979-486837115d00",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 94.4577,
+        "units": 21.172
+      }
+    },
+    {
+      "date": "2025-12-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "18fdca74-1ce1-4845-88ed-a2997c5c24ba",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 94.9398,
+        "units": 21.065
+      }
+    },
+    {
+      "date": "2026-01-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "dee93a37-bd64-4b33-ab5e-5c5cbc62f2b5",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 94.9335,
+        "units": 21.066
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "d5ae89b1-ca17-4869-aac9-77737c0a2521",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 93.1373,
+        "units": 21.473
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "7cb49ceb-b064-4894-9d9d-99ad9a472369",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 91.42,
+        "units": 21.88
+      }
+    },
+    {
+      "date": "2026-04-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "40b96a0f-6121-45df-8523-d3fb28fe700f",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 86.52,
+        "units": 23.12
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "2498662c-23fd-4791-9d7e-4002cf0375e9",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 91.26,
+        "units": 21.91
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "e6f63442-2f1d-485b-9312-dad5f99af8a7",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 89.68,
+        "units": 22.3
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "0ad59512-72aa-49a8-82ad-803c97127cb2",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 90.3,
+        "units": 22.15
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "5e9000ea-f772-4512-a6b9-54606c0feedd",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2000,
+      "fundFigures": {
+        "nav": 93.61,
+        "units": 21.36
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 4000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "175228a4-615b-4951-8200-154e19f9e778",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 4000,
+      "fundFigures": {
+        "nav": 90.34,
+        "units": 44.27
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 4000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "Parag Parikh Flexi Cap Fund Direct Growth",
+        "folioNumber": "2888",
+        "charges": "0"
+      },
+      "id": "c624d9af-f2c6-4b82-826d-3924e58abac8",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 4000,
+      "fundFigures": {
+        "nav": 89,
+        "units": 44.94
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Gold Fund Direct Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "f227104e-5dd7-4723-8be7-cde8b4ec169b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 46.38,
+        "units": 21.56
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Gold Fund Direct Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "ee3faa04-5c6f-4f91-a78f-1441f8e59d09",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 44.87,
+        "units": 22.29
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Gold Fund Direct Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "a7a0be72-692c-41c5-963b-db1e7406830d",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 42.88,
+        "units": 23.32
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Gold Fund Direct Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "fccdffe1-da4e-469e-ab99-33689c93e245",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 39.2,
+        "units": 25.51
+      }
+    },
+    {
+      "date": "2025-01-09",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "abda8c65-c938-481c-9c3c-c30c9aace6b8",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 122.4917,
+        "units": 8.163
+      }
+    },
+    {
+      "date": "2025-02-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "bdfd9c04-f9c8-4d6f-9c4a-2859c021a8bb",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 110.135,
+        "units": 9.079
+      }
+    },
+    {
+      "date": "2025-03-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "31bb5c76-750a-4fa7-8b95-5c107677fc7d",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 101.498,
+        "units": 9.852
+      }
+    },
+    {
+      "date": "2025-04-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "a4e1ae4a-2d4f-44c0-8907-610ce8f80680",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 106.0984,
+        "units": 9.425
+      }
+    },
+    {
+      "date": "2025-05-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "56ba6490-0ec9-4e33-a4e1-c0e517466754",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 107.9502,
+        "units": 9.263
+      }
+    },
+    {
+      "date": "2025-06-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "9aa67726-5c13-4c49-b139-3a7c036adcdb",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 114.0019,
+        "units": 8.771
+      }
+    },
+    {
+      "date": "2025-07-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "5c410b4a-1a2b-4d62-87d3-ddb7bdc664f0",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 120.3969,
+        "units": 8.305
+      }
+    },
+    {
+      "date": "2025-08-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "04f97ca8-0522-463c-bb3b-e81dc5fff79b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 118.0363,
+        "units": 8.472
+      }
+    },
+    {
+      "date": "2025-09-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "b11cb250-82e9-40a4-8b2f-73a04041dbfd",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 119.7118,
+        "units": 8.353
+      }
+    },
+    {
+      "date": "2025-10-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "a2b6458c-ef77-4dc9-8e08-e92e1d768a0c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 115.8423,
+        "units": 8.632
+      }
+    },
+    {
+      "date": "2025-11-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "2bb89621-7a82-41de-adbe-89b5e9c33f03",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 119.7089,
+        "units": 8.353
+      }
+    },
+    {
+      "date": "2025-12-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "378ade7e-384d-48bb-b98d-0c61f3a8ccd6",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 118.6849,
+        "units": 8.425
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "7f00fff7-5edc-4b85-91c2-868ea3f354ee",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 105.5445,
+        "units": 9.474
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "78166197-5b3e-4f4a-96d3-55ddebf5c920",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 101.37,
+        "units": 9.86
+      }
+    },
+    {
+      "date": "2026-04-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "67e6ce8b-d62d-4ce4-abe0-17b711f0c9f8",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 98.08,
+        "units": 10.2
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "54e9b822-630c-40de-b6d0-6b448e31fc5e",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 105.39,
+        "units": 9.49
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "0069f285-22ff-469f-a6f6-f786cd968206",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 105.64,
+        "units": 9.47
+      }
+    },
+    {
+      "date": "2026-07-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "1eb9dd1c-bf61-455c-aea0-6e8a68e95a8c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 110.11,
+        "units": 9.08
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "528d7375-595d-45f2-8313-fb0bf61ff873",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 117.6,
+        "units": 8.5
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "e027eacf-860f-42a0-bcdd-598fcd0a33e1",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2500,
+      "fundFigures": {
+        "nav": 120.23,
+        "units": 20.79
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 2500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Motilal Oswal Midcap Fund Direct Growth",
+        "folioNumber": "0504",
+        "charges": "0"
+      },
+      "id": "edb35672-79b4-4681-b045-22754f4733f5",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 2500,
+      "fundFigures": {
+        "nav": 116.03,
+        "units": 21.54
+      }
+    },
+    {
+      "date": "2025-11-14",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 3000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "9dbb6de1-28af-483f-a536-12968337e967",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 3000,
+      "fundFigures": {
+        "nav": 10.22,
+        "units": 293.527
+      }
+    },
+    {
+      "date": "2025-12-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "d1c6c845-e3e7-4eca-b389-a851fbede0bf",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 10.21,
+        "units": 97.938
+      }
+    },
+    {
+      "date": "2026-01-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "3f227e26-ab3a-4c12-8df6-301830fdae3c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 10.35,
+        "units": 96.614
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "49185661-504e-4416-95c1-2fcf14544669",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 9.91,
+        "units": 100.903
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "b7e64c84-8087-4d7a-9785-d67d37899a42",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 9.93,
+        "units": 100.7
+      }
+    },
+    {
+      "date": "2026-04-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "429b5b25-9fe9-44f3-8126-5b54310ce219",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 9.17,
+        "units": 109.05
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "1ef6d94f-df61-4450-9b46-fbe665a6ed0d",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 9.75,
+        "units": 102.55
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "d49794b8-9d4d-44b6-88fc-6e304152121a",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 9.62,
+        "units": 103.95
+      }
+    },
+    {
+      "date": "2026-07-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "3a9eb409-66fd-4e03-901a-3304bd48e25e",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 9.96,
+        "units": 100.36
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "JioBlackRock Flexi Cap Fund Direct Growth",
+        "folioNumber": "5095",
+        "charges": "0"
+      },
+      "id": "c92ad016-2691-4522-8bd6-f56504644889",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 10.18,
+        "units": 98.24
+      }
+    },
+    {
+      "date": "2024-03-11",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "a063114d-2cc4-431c-a514-34ee936d0bd7",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 155.8802,
+        "units": 3.207
+      }
+    },
+    {
+      "date": "2024-04-08",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "f52f9b72-6012-48da-b7f7-80e64a042e7d",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 163.5753,
+        "units": 3.057
+      }
+    },
+    {
+      "date": "2024-05-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "66ff5692-5e5a-4633-bdeb-6ad28b24bf0c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 167.3441,
+        "units": 2.988
+      }
+    },
+    {
+      "date": "2024-06-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "8c8993a8-967a-47d0-beac-a6e6abe8d7bb",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 178.2514,
+        "units": 2.805
+      }
+    },
+    {
+      "date": "2024-07-08",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "1cca261b-c93b-4937-94e5-6231587acc6c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 195.7025,
+        "units": 2.555
+      }
+    },
+    {
+      "date": "2024-08-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "ec18e274-e159-48b7-b7df-674a4186ce9b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 193.9231,
+        "units": 2.578
+      }
+    },
+    {
+      "date": "2024-09-09",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "545c3afb-d5c8-4ec6-b7ef-3e7325bb392e",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 199,
+        "units": 2.512
+      }
+    },
+    {
+      "date": "2024-10-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "a1254f43-90b5-438d-974e-93ca0af7713d",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 193.6749,
+        "units": 2.582
+      }
+    },
+    {
+      "date": "2024-11-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "9bb397b0-7518-4926-a111-f801cac0099e",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 198.857,
+        "units": 2.514
+      }
+    },
+    {
+      "date": "2024-12-09",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "081c9072-7e51-404e-8b5c-348f19722134",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 202.4178,
+        "units": 2.47
+      }
+    },
+    {
+      "date": "2025-01-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "87c7ce4a-a0d3-4061-9293-101b70e5b690",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 194.3965,
+        "units": 2.572
+      }
+    },
+    {
+      "date": "2025-02-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "f1997170-44ad-4927-af30-1c885f5362ba",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 176.5747,
+        "units": 5.663
+      }
+    },
+    {
+      "date": "2025-03-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "ed9e9532-11e3-4389-ac88-b3ebe58e8766",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 163.5139,
+        "units": 6.115
+      }
+    },
+    {
+      "date": "2025-04-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "83d0ec55-e15b-4df3-b2cf-24bef19fa2a7",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 160.1016,
+        "units": 6.246
+      }
+    },
+    {
+      "date": "2025-05-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "d5431119-f365-48e5-ab09-e3962653388f",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 172.2897,
+        "units": 5.804
+      }
+    },
+    {
+      "date": "2025-06-09",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "e1865dd5-8a53-41c6-923a-47e82d4e21b3",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 190.6581,
+        "units": 5.245
+      }
+    },
+    {
+      "date": "2025-07-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "8529771c-5f1e-4f11-bae3-0f1a68cb314c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 193.7459,
+        "units": 5.161
+      }
+    },
+    {
+      "date": "2025-08-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "8be892be-d588-46ac-a564-00add4e94121",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 186.6247,
+        "units": 5.358
+      }
+    },
+    {
+      "date": "2025-09-08",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "75bafea6-3316-483d-abcd-914f133c7b0b",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 188.4364,
+        "units": 5.307
+      }
+    },
+    {
+      "date": "2025-10-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "714e0349-a10c-43cd-881f-de6acafbca2f",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 189.0718,
+        "units": 5.289
+      }
+    },
+    {
+      "date": "2025-11-07",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "ab34fe85-3398-4844-ad4b-1ec7f3b7f948",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 189.4168,
+        "units": 5.279
+      }
+    },
+    {
+      "date": "2025-12-08",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "32c013dd-c700-4ae2-a4cc-a16ad9307193",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 182.8301,
+        "units": 5.469
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "450bdbb0-4620-4b5b-9000-40b17577f6e4",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 177.0445,
+        "units": 5.648
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "727ff548-c2e0-40f6-ac03-7b6a6010443f",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 179.5,
+        "units": 5.57
+      }
+    },
+    {
+      "date": "2026-04-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "e495d878-980b-4dbe-a71a-9eee93539c54",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 171.91,
+        "units": 5.82
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "4ef6d16d-117a-456b-81a1-e8342ade6966",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 194.29,
+        "units": 5.15
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "c6b5bd75-40e3-4544-ac9e-865ac67ab545",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 193.94,
+        "units": 5.16
+      }
+    },
+    {
+      "date": "2026-07-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "3a110e61-bd7d-45cd-840d-97be75acbb41",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 205.28,
+        "units": 4.87
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "KFINTECH",
+        "fundName": "Nippon India Small Cap Fund Direct Growth",
+        "folioNumber": "1587",
+        "charges": "0"
+      },
+      "id": "afbec443-a5f5-4814-b4dc-4c006bb0a8b8",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 205.85,
+        "units": 4.86
+      }
+    },
+    {
+      "date": "2024-02-05",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "80f4fd29-a43f-43da-8047-4d7fe9c78e34",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 357.6511,
+        "units": 1.398
+      }
+    },
+    {
+      "date": "2024-03-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "b185cb9d-48a6-4474-a124-5d9a0bdacc2f",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 367.0027,
+        "units": 1.362
+      }
+    },
+    {
+      "date": "2024-04-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "212c00ac-36ed-412d-8bfc-839538be2ef5",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 370.6382,
+        "units": 1.349
+      }
+    },
+    {
+      "date": "2024-05-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "bb6d5b43-c4eb-4102-b9b0-b60fc6008f01",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 381.6414,
+        "units": 1.31
+      }
+    },
+    {
+      "date": "2024-06-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "5bec84df-9365-4c8b-a60c-9b5a7cd08117",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 392.7018,
+        "units": 1.273
+      }
+    },
+    {
+      "date": "2024-07-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "1b2419b1-df18-4394-8785-37bcda9fc668",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 411.4765,
+        "units": 1.215
+      }
+    },
+    {
+      "date": "2024-08-05",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "1d7a58cb-2b15-48bb-a704-60f2ce567d7c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 411.6932,
+        "units": 1.214
+      }
+    },
+    {
+      "date": "2024-09-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "99475b2a-4611-403a-acc2-8b8d2e2ed00a",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 431.4328,
+        "units": 1.159
+      }
+    },
+    {
+      "date": "2024-10-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "507070ad-cae4-45be-bead-2d68ff6d4726",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 431.3037,
+        "units": 1.159
+      }
+    },
+    {
+      "date": "2024-11-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "e2556b60-cde3-4720-969b-32da390e7469",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 410.6292,
+        "units": 1.218
+      }
+    },
+    {
+      "date": "2024-12-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "92a8872f-6b92-4d4c-a67f-42ce6d9e43eb",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 419.4468,
+        "units": 1.192
+      }
+    },
+    {
+      "date": "2025-01-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 500,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "1f4720c4-95a0-45b7-8c23-c031762c3d91",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 500,
+      "fundFigures": {
+        "nav": 412.9682,
+        "units": 1.211
+      }
+    },
+    {
+      "date": "2025-02-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "c499e296-dcc2-4b3f-8e77-f3df8efa12b8",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 393.016,
+        "units": 2.544
+      }
+    },
+    {
+      "date": "2025-03-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "d1325004-2bdf-4cac-835b-3e422874f340",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 370.7107,
+        "units": 2.697
+      }
+    },
+    {
+      "date": "2025-04-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "6b5b63ab-1560-43e4-84dd-fe442a112c19",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 389.6471,
+        "units": 2.566
+      }
+    },
+    {
+      "date": "2025-05-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "0d2dc456-813f-4b80-9113-e4ddfbf5efb8",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 402.0808,
+        "units": 2.487
+      }
+    },
+    {
+      "date": "2025-06-02",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "ff2d0678-40dd-4cf2-8730-2b060e0902e9",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 411.5001,
+        "units": 2.43
+      }
+    },
+    {
+      "date": "2025-07-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "d5b616a5-3a2b-4330-af6c-1ee7f8cd6b5c",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 425.0037,
+        "units": 2.353
+      }
+    },
+    {
+      "date": "2025-08-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "54b89be9-fcf2-4a87-8420-425fe356c415",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 410.0925,
+        "units": 2.438
+      }
+    },
+    {
+      "date": "2025-09-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "f8dcbf4a-f468-4647-b2e0-4972593cf843",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 410.8945,
+        "units": 2.434
+      }
+    },
+    {
+      "date": "2025-10-01",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "b50cd3c6-c68b-40a4-b93a-5d7ca6d00382",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 413.338,
+        "units": 2.419
+      }
+    },
+    {
+      "date": "2025-11-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "54bc7fd1-ecc3-44ba-9133-ff318ae114d0",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 430.3787,
+        "units": 2.323
+      }
+    },
+    {
+      "date": "2025-12-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "bb48e220-ba94-49fc-9b1e-078509cfeada",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 432.2929,
+        "units": 2.313
+      }
+    },
+    {
+      "date": "2026-01-05",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "cef0b7c2-985d-41c1-a449-f50092ad23da",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 438.509,
+        "units": 2.28
+      }
+    },
+    {
+      "date": "2026-02-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "ce6a21bb-a52b-4198-b0cd-0b877bebb518",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 428.2989,
+        "units": 2.335
+      }
+    },
+    {
+      "date": "2026-03-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "479e244c-be78-42ca-a763-7b3074257671",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 414.71,
+        "units": 2.41
+      }
+    },
+    {
+      "date": "2026-04-06",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "808379f6-f0ab-412b-8d62-259ed4434f83",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 390,
+        "units": 2.56
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "0a36a410-daf9-4ba5-9093-56b13baf975a",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 410.42,
+        "units": 2.44
+      }
+    },
+    {
+      "date": "2026-06-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "af31fb37-7159-4dcb-b4e3-833a12b33daf",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 404.55,
+        "units": 2.47
+      }
+    },
+    {
+      "date": "2026-07-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "5aa591f7-5c15-4000-91b8-3221a55047b3",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 413.66,
+        "units": 2.42
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "type": "SIP",
+      "title": "MF",
+      "amount": 1000,
+      "basisRemoved": "",
+      "details": {
+        "platform": "CAMS",
+        "fundName": "SBI Contra Direct Plan Growth",
+        "folioNumber": "7955",
+        "charges": "0"
+      },
+      "id": "9f1379c0-f3f6-4c33-b71a-4717383719dc",
+      "category": "Mutual Fund",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 1000,
+      "fundFigures": {
+        "nav": 423.41,
+        "units": 2.36
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "type": "Deposit",
+      "title": "RD",
+      "amount": 3000,
+      "value": 3000,
+      "details": {
+        "platform": "Stable Money",
+        "bankName": "Suryoday SFB",
+        "accountNumber": "8198",
+        "interestRate": "8.1",
+        "tenureMonths": "30",
+        "autoDebitDay": "1",
+        "startDate": "2026-08-01",
+        "maturityDate": "2029-02-01"
+      },
+      "id": "a94abe8b-e76e-4b51-8c51-31477086ce0d",
+      "category": "Recurring Deposit",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true
+    },
+    {
+      "date": "2026-09-01",
+      "type": "Deposit",
+      "title": "RD",
+      "amount": 3000,
+      "value": 6000,
+      "details": {
+        "platform": "Stable Money",
+        "bankName": "Suryoday SFB",
+        "accountNumber": "8198",
+        "interestRate": "8.1",
+        "tenureMonths": "30",
+        "autoDebitDay": "1",
+        "startDate": "2026-08-01",
+        "maturityDate": "2029-02-01"
+      },
+      "id": "e4090195-a32d-44ff-82a4-c3e9bb2d1bf6",
+      "category": "Recurring Deposit",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-10-01",
+      "type": "Deposit",
+      "title": "RD",
+      "amount": 3000,
+      "value": 9000,
+      "details": {
+        "platform": "Stable Money",
+        "bankName": "Suryoday SFB",
+        "accountNumber": "8198",
+        "interestRate": "8.1",
+        "tenureMonths": "30",
+        "autoDebitDay": "1",
+        "startDate": "2026-08-01",
+        "maturityDate": "2029-02-01"
+      },
+      "id": "91453409-8f16-4cd7-9545-fd3d5af8cdad",
+      "category": "Recurring Deposit",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-11-01",
+      "type": "Deposit",
+      "title": "RD",
+      "amount": 3000,
+      "value": 12000,
+      "details": {
+        "platform": "Stable Money",
+        "bankName": "Suryoday SFB",
+        "accountNumber": "8198",
+        "interestRate": "8.1",
+        "tenureMonths": "30",
+        "autoDebitDay": "1",
+        "startDate": "2026-08-01",
+        "maturityDate": "2029-02-01"
+      },
+      "id": "7f39b990-3d95-4e81-80cb-04dca50d383b",
+      "category": "Recurring Deposit",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-12-01",
+      "type": "Deposit",
+      "title": "RD",
+      "amount": 3000,
+      "value": 15000,
+      "details": {
+        "platform": "Stable Money",
+        "bankName": "Suryoday SFB",
+        "accountNumber": "8198",
+        "interestRate": "8.1",
+        "tenureMonths": "30",
+        "autoDebitDay": "1",
+        "startDate": "2026-08-01",
+        "maturityDate": "2029-02-01"
+      },
+      "id": "6fae6e8f-fa46-4ae3-b1dc-39cbe97f9c2a",
+      "category": "Recurring Deposit",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2023-08-19",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "bb79fe0f-156a-4263-afa4-c193bbe022e2",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2023-09-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 20000,
+      "value": 20000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "7e5afc7e-0654-4618-909a-6b7d6f092c91",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2023-10-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "ebf32ac2-816d-4772-aa60-695cbc31252a",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2023-11-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4050,
+      "value": 4050,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "5b2ea450-85be-4d74-a399-f6ff7386f72b",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2023-12-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "b2e539b2-ee35-4396-97fe-b631182d5e0d",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-01-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "15c0491e-2fd4-4d02-8374-50c14d1028c9",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-02-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "7481e8c0-0ec7-4460-aba0-74e35b501f81",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-03-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2023-24",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "f969eac1-99a6-4ae7-ae2f-6c4c20ba4c7d",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-04-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "4f79ab5a-8139-4405-95ca-3b8eee327d72",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-05-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "c6fa6c7b-dec5-48c8-b379-47ab2faf95ad",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-06-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "c4605e1f-f27f-49e9-991f-d60e837def48",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-07-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "5e76de57-955f-4d98-a44d-44b8ee30cdf3",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-08-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "553fc8a0-1e26-4d12-8914-c833c15a6aad",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-09-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "452a43ef-9f01-4202-9064-151703d659b9",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-10-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "de1243a5-0a55-4b98-b9ef-c31834b1285f",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-11-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 4000,
+      "value": 4000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "40c2d1b0-aa9c-4117-8d87-8d64de15377f",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2024-12-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "613ce23c-db69-4c0e-98e2-b01d0530d000",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-01-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "aac64983-d204-472e-9030-caa95bdc9982",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-02-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "06210fb7-b3a5-4768-bdc3-f90308585c7f",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-03-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2024-25",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "3bc1bb01-5d4c-4e46-ae0b-af2a4f14b4f4",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-04-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "33c01028-d4c5-4d53-bc6c-1ac3347dfc5b",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-05-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "df204870-d30e-4914-b0e8-22d373aedf40",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-06-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "891ea551-74ba-4e18-a837-2f2a4a0a8434",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-07-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "714ff81a-89d4-4db3-b42c-7bec57d5dfd8",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-08-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "22976691-7dca-4c4b-ba5a-efd8dd1820a0",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-09-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "5153761d-c719-4c52-9985-394c153799bb",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-10-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "fa75251d-8045-4eac-acce-82778eb1b0c2",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-11-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "b931fbfa-29e7-44d9-951b-fbc2ce4afb49",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2025-12-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "45f24b0c-5dd5-4902-8cf8-9cdf09926cd7",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-01-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "ec9f67c6-2d9c-44b3-901c-e026eb56e378",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-02-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "afa58c65-3014-4f28-8446-a5b6e963d7f1",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-03-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 5000,
+      "value": 5000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2025-26",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "363404fd-faa7-41ec-8e7f-d77042821119",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-04-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "512ea345-2b09-4f93-b630-db95c4df2ef0",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-05-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "c6eac49f-316a-4fa1-9280-bf3050027f0f",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-06-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "dc6fab37-55de-4e3a-a597-caa6de9cc557",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-07-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "79685d3d-4b98-493c-8d53-13273aabc2b8",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-08-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "817159c9-4860-4e20-af61-144b6a06b5aa",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-09-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "45e815bf-a3cf-4c57-a230-eecbcd51cb75",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-10-02",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "24f4fefd-05d6-47f7-9368-4d858a36ce43",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-11-06",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "436fa90c-cc0d-43e6-8167-081b4d47c5ee",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-12-06",
+      "type": "Deposit",
+      "title": "PPF",
+      "amount": 6000,
+      "value": 6000,
+      "details": {
+        "platform": "Yono SBI",
+        "bankName": "State Bank Of India",
+        "accountNumber": "4763",
+        "financialYear": "2026-27",
+        "interestRate": "7.1",
+        "tenureMonths": "180",
+        "startDate": "2023-08-19",
+        "maturityDate": "2038-07-02",
+        "autoDebitDay": "2",
+        "depositFrequency": "Monthly"
+      },
+      "id": "57021bff-8643-47dc-b15d-4e326a4a9bfb",
+      "category": "PPF",
+      "amountNeedsReview": false,
+      "valueNeedsReview": false
+    },
+    {
+      "date": "2026-06-23",
+      "type": "Deposit",
+      "title": "FD",
+      "amount": 100000,
+      "details": {
+        "platform": "Ujjivan",
+        "bankName": "Ujjivan SFB",
+        "accountNumber": "5670",
+        "interestRate": "7.8",
+        "interestPayout": "At maturity",
+        "tenureMonths": "24",
+        "startDate": "2026-06-22",
+        "maturityDate": "2028-06-22",
+        "maturityAmount": "116720"
+      },
+      "id": "a427a7e3-f5d4-4d06-90a4-eac1df65b77e",
+      "category": "Fixed Deposit",
+      "amountNeedsReview": false,
+      "valueNeedsReview": true,
+      "value": 100000
+    }
+  ],
+  "reminders": [
+    {
+      "id": "3fa2b8db-d88f-4e2f-b5d4-c21e6049ac13",
+      "name": "UTI Nifty 50 Index Fund Direct Growth",
+      "dueDate": "2026-12-06",
+      "frequency": "monthly",
+      "category": "Mutual Fund",
+      "amount": 4000,
+      "endDate": "",
+      "completed": false
+    },
+    {
+      "id": "d4203983-ac0c-4bb9-aa43-9bd818e25a37",
+      "name": "SBI Nifty Next 50 Index Fund Direct Growth",
+      "dueDate": "2027-01-06",
+      "frequency": "monthly",
+      "category": "Mutual Fund",
+      "amount": 2000,
+      "endDate": "",
+      "completed": false
+    }
+  ],
+  "settings": {
+    "reminders": true,
+    "autoBackup": false,
+    "lock": false,
+    "pinHash": ""
+  }
+}
