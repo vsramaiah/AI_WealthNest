@@ -1,13 +1,10 @@
 // Shared vector mark; geometry matches the favicon and raster assets.
 export const ascendingLedger = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="67" fill="#F2F8F6"/><rect x="30" y="125" width="78" height="17" rx="8.5" fill="#232B38"/><rect x="49" y="100" width="78" height="17" rx="8.5" fill="#00B86B"/><rect x="68" y="75" width="78" height="17" rx="8.5" fill="#38D456"/><circle cx="107" cy="59" r="12" fill="#FF9500"/></svg>`;
 
-export const materialSymbolNames = Object.freeze([
-  "category"
-]);
-const materialSymbolSet = new Set(materialSymbolNames);
-
 // All interface icons are self-contained, so they also render offline.
 export const iconPaths = Object.freeze({
+  category:'<rect x="3.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.2"/>',
+  duplicate:'<path d="M0 0h24v24H0z" fill="none"/><path fill="currentColor" d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2m0 16H8V7h11z"/>',
   share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"/>',
   delete:'<path d="M4 7h16M10 11v6m4-6v6M5.5 7l1 13h11l1-13M9 7V4h6v3"/>',
   home:'<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>',
@@ -66,5 +63,5 @@ const filledIconNames = new Set(["house", "pie_chart", "settings", "table_view",
 export function icon(name) {
   const paths = iconPaths[name];
   if (paths) { const category=name.startsWith('category_'),filled=filledIconNames.has(name); return `<svg class="app-icon${category?' category-icon':''}" viewBox="${iconViewBoxes[name]||'0 0 24 24'}" ${category||filled?'fill="currentColor"':'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'} aria-hidden="true" focusable="false">${paths}</svg>`; }
-  return materialSymbolSet.has(name) ? `<span class="material-symbols-rounded app-icon app-icon-font" aria-hidden="true">${name}</span>` : '';
+  return '';
 }

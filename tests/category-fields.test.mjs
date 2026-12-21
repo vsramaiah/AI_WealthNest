@@ -5,7 +5,7 @@ import { entryFields, renderFields } from '../js/category-fields.js';
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
 test('every non-stock investment category has category-specific details', () => {
-  for (const category of ['Mutual Fund','Gold / Silver','Fixed Deposit','Recurring Dep.','PPF','EPFO','NPS','Bonds','Crypto','LIC','Real Estate']) {
+  for (const category of ['Mutual Fund','Gold / Silver','Fixed Deposit','Recurring Deposit','PPF','EPFO','NPS','Bonds','Crypto','LIC','Real Estate']) {
     assert.ok(entryFields[category]?.length, `${category} should have category-specific fields`);
   }
 });

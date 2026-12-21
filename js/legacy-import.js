@@ -1,4 +1,4 @@
-const names = { stocks:'Stocks', mf:'Mutual Fund', goldSilver:'Gold / Silver', fd:'Fixed Deposit', rd:'Recurring Dep.', ppf:'PPF', epf:'EPFO', nps:'NPS', bonds:'Bonds', lic:'LIC', crypto:'Crypto', realEstate:'Real Estate' };
+const names = { stocks:'Stocks', mf:'Mutual Fund', goldSilver:'Gold / Silver', fd:'Fixed Deposit', rd:'Recurring Deposit', ppf:'PPF', epf:'EPFO', nps:'NPS', bonds:'Bonds', lic:'LIC', crypto:'Crypto', realEstate:'Real Estate' };
 const number = value => Number.isFinite(Number(value)) && Number(value) >= 0 ? Number(value) : 0;
 const text = value => typeof value === 'string' ? value : '';
 const validDate = value => {
@@ -54,5 +54,5 @@ export function convertLegacyBackup(backup) {
     const details = Object.fromEntries(['ticker','broker','exchange','quantity','pricePerShare','charges','assetType','holdingType','pricePerGram','bankName','accountNumber','interestRate','tenureMonths','maturityDate','financialYear','employeeContribution','employerContribution','tier','scheme','faceValue','price','symbol','location','propertyType'].filter(key=>raw[key]!=null).map(key=>[key,raw[key]]));
     return {id:text(txn.id)||crypto.randomUUID(), category:names[txn.category], title:text(raw.batchLabel || raw.stockName || raw.fundName || raw.bankName || raw.policyName || raw.propertyName || raw.coinName || raw.bondName) || names[txn.category], accountId:text(raw.masterId), type:convertedType, date, amount, amountNeedsReview, value:amount, details, nav:raw.nav??'', units:raw.units??'', notes:text(raw.notes), legacy:txn};
   });
-  return { version:1, name:'Investor', accounts, entries, settings:{reminders:true,autoBackup:false,lock:false,pinHash:''}, importedFromLegacy:true };
+  return { version:1, name:'Investor', accounts, entries, settings:{reminders:true,lock:false,pinHash:''}, importedFromLegacy:true };
 }

@@ -2,10 +2,6 @@ let installPrompt = null;
 let waitingWorker = null;
 let updateInProgress = false;
 
-// Remove notices left behind by older PWA prompt implementations.
-document.getElementById('install-notice')?.remove();
-document.getElementById('update-notice')?.remove();
-
 window.addEventListener('beforeinstallprompt', event => {
   event.preventDefault();
   installPrompt = event;
@@ -18,7 +14,7 @@ window.addEventListener('wealthnest:install', async () => {
     return;
   }
   const installed = window.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone === true;
-  alert(installed ? 'WealthNest is already installed on this device.' : 'To install WealthNest, open your browser menu and choose Install app or Add to Home Screen.');
+  window.dispatchEvent(new CustomEvent('wealthnest:notice',{detail:{title:installed?'Already installed':'Install WealthNest',message:installed?'WealthNest is already installed on this device.':'To install WealthNest, open your browser menu and choose Install app or Add to Home Screen.'}}));
 });
 window.addEventListener('wealthnest:apply-update', () => {
   if (!waitingWorker) return;

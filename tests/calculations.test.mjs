@@ -53,3 +53,8 @@ test('interest and dividends increase recorded value without adding to invested 
   ]);
   assert.deepEqual(summary,{invested:0,value:200,incomplete:false});
 });
+
+test('real estate rent increases income value without increasing invested principal', () => {
+  const summary=sumEntries([{category:'Real Estate',type:'Rent',amount:1500,value:1500}]);
+  assert.deepEqual(summary,{invested:0,value:1500,incomplete:false});
+});

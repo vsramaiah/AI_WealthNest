@@ -1,22 +1,11 @@
 // Optional category details complement the shared transaction fields.
 const options = values => values.map(value => [value,value]);
 
-export const accountFields = {
-  'Mutual Fund': [['folioNumber','Folio number'],['platform','Platform'],['investmentType','Investment type','select',options(['SIP','Lumpsum'])]],
-  'Recurring Dep.': [['bankName','Bank'],['accountNumber','Account number (last 4 digits)'],['interestRate','Annual interest rate (%)','number'],['tenureMonths','Tenure (months)','number'],['maturityDate','Maturity date','date']],
-  'LIC': [['policyNumber','Policy number'],['insurer','Insurer'],['sumAssured','Sum assured','number'],['maturityDate','Maturity date','date']],
-  'PPF': [['bankName','Bank'],['accountNumber','Account number (last 4 digits)'],['interestRate','Annual interest rate (%)','number'],['maturityDate','Maturity date','date']],
-  'EPFO': [['employerName','Employer'],['uanNumber','UAN'],['memberId','Member ID'],['joiningDate','Joining date','date'],['exitDate','Exit date','date']],
-  'NPS': [['pranNumber','PRAN'],['tier','Tier','select',options(['Tier I','Tier II'])],['scheme','Scheme']],
-  'Bonds': [['issuer','Issuer'],['couponRate','Coupon rate (%)','number'],['couponPaymentDate','Coupon date','date'],['maturityDate','Maturity date','date']],
-  'Crypto': [['symbol','Symbol'],['network','Network'],['exchange','Exchange']],
-};
-
 export const entryFields = {
   'Mutual Fund': [['fundName','Fund name'],['folioNumber','Folio number'],['platform','Platform']],
   'Gold / Silver': [['assetType','Asset type','select',options(['Gold','Silver'])],['holdingType','Holding type','select',options(['Physical','ETF','Digital'])],['quantity','Quantity (grams)','number'],['pricePerGram','Price per gram','number'],['charges','Charges','number']],
   'Fixed Deposit': [['bankName','Bank'],['accountNumber','Account number (last 4 digits)'],['interestRate','Annual interest rate (%)','number'],['tenureMonths','Tenure (months)','number'],['startDate','Start date','date'],['maturityDate','Maturity date','date'],['payoutType','Interest payout','select',options(['At maturity','Monthly','Quarterly','Yearly'])]],
-  'Recurring Dep.': [['bankName','Bank'],['accountNumber','Account number (last 4 digits)'],['interestRate','Annual interest rate (%)','number'],['tenureMonths','Tenure (months)','number'],['autoDebitDay','Auto-debit day (1–31)','number'],['startDate','Start date','date'],['maturityDate','Maturity date','date']],
+  'Recurring Deposit': [['bankName','Bank'],['accountNumber','Account number (last 4 digits)'],['interestRate','Annual interest rate (%)','number'],['tenureMonths','Tenure (months)','number'],['autoDebitDay','Auto-debit day (1–31)','number'],['startDate','Start date','date'],['maturityDate','Maturity date','date']],
   'PPF': [['bankName','Bank'],['accountNumber','Account number (last 4 digits)'],['financialYear','Financial year'],['interestRate','Annual interest rate (%)','number']],
   'EPFO': [['employerName','Employer name'],['uanNumber','UAN (last 4 digits)'],['memberId','Member ID'],['joiningDate','Joining date','date'],['exitDate','Exit date','date'],['employeeContribution','Employee contribution','number'],['employerContribution','Employer contribution','number']],
   'NPS': [['pranNumber','PRAN'],['tier','Tier','select',options(['Tier I','Tier II'])],['scheme','Scheme']],

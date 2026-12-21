@@ -14,12 +14,13 @@ export function tradeAmount(category, details, type) {
 
 // Fixed income calculations: approximate simple-interest illustrations.
 export function depositProjection(category, amount, rate, months) {
-  if (!['Fixed Deposit','Recurring Dep.'].includes(category)) throw Error('Choose a fixed or recurring deposit.');
+  const normalizedCategory = category === 'Recurring Dep.' ? 'Recurring Deposit' : category;
+  if (!['Fixed Deposit','Recurring Deposit'].includes(normalizedCategory)) throw Error('Choose a fixed or recurring deposit.');
   if ([amount, rate, months].some(v => v === '' || v == null)) throw Error('Enter amount, annual rate and tenure.');
   const principal = Number(amount), annual = Number(rate), tenure = Number(months);
   if (!Number.isFinite(principal) || principal <= 0 || !Number.isFinite(annual) || annual < 0 || !Number.isSafeInteger(tenure) || tenure <= 0) throw Error('Enter a positive amount, non-negative rate and whole number of months.');
-  const invested = category === 'Fixed Deposit' ? principal : principal * tenure;
-  const interest = category === 'Fixed Deposit' ? principal * annual * tenure / 1200 : principal * tenure * (tenure + 1) * annual / 2400;
+  const invested = normalizedCategory === 'Fixed Deposit' ? principal : principal * tenure;
+  const interest = normalizedCategory === 'Fixed Deposit' ? principal * annual * tenure / 1200 : principal * tenure * (tenure + 1) * annual / 2400;
   if (!Number.isSafeInteger(Math.round((invested + interest) * 100))) throw Error('The projected amount is too large.');
   return { invested: Math.round(invested * 100) / 100, interest: Math.round(interest * 100) / 100, maturity: Math.round((invested + interest) * 100) / 100 };
 }
@@ -84,7 +85,7 @@ export function entryAmounts(entry) {
       incomplete: Boolean(entry.amountNeedsReview),
     };
   }
-  if (entry.type === 'Interest' || entry.type === 'Dividends' || entry.type === 'Dividend') {
+  if (entry.type === 'Interest' || entry.type === 'Dividends' || entry.type === 'Dividend' || entry.type === 'Rent') {
     return { invested: 0, value: Number(entry.value ?? entry.amount) || 0, incomplete: Boolean(entry.amountNeedsReview) };
   }
   return { invested: Number(entry.amount) || 0, value: Number(entry.value ?? entry.amount) || 0, incomplete: Boolean(entry.amountNeedsReview) };

@@ -22,10 +22,10 @@ Serve this folder over localhost; do not open the HTML file directly. On Windows
 Or use Python:
 
 ```sh
-python -m http.server 8766
+python -m http.server 8000
 ```
 
-Then open `http://localhost:8766` (or the URL printed by the Windows server script). PWA installation and service workers require localhost or HTTPS.
+Then open `http://localhost:8000` (or the URL printed by the Windows server script). PWA installation and service workers require localhost or HTTPS.
 
 ## Project structure
 
@@ -35,7 +35,7 @@ Then open `http://localhost:8766` (or the URL printed by the Windows server scri
 - `js/app.js` — UI rendering, navigation, event handling, and local app state.
 - `js/icons.js` — shared inline SVG icon registry and brand mark.
 - `js/calculations.js`, `js/category-fields.js`, `js/reminders.js` — calculation, form-field, and reminder utilities.
-- `js/backup.js`, `js/legacy-import.js`, `js/backup-folder.js`, `js/auto-backup.js` — backup, restore, export, and migration support.
+- `js/backup.js`, `js/legacy-import.js`, `js/backup-folder.js` — backup, restore, export, and migration support.
 - `js/pwa.js`, `js/service-worker.js`, `service-worker.mjs` — install/update behavior, caching, and offline support.
 - `fonts/` — local font files; no remote font service is required.
 - `tests/` — Node.js built-in test suite.
@@ -46,7 +46,7 @@ There is no React, Tailwind, or front-end bundler in this app. Runtime JavaScrip
 
 App data is stored in browser local storage for the exact origin, including its hostname and port. Changing browser/device or clearing site data can remove access to that data. Download a JSON backup regularly and store it somewhere safe. Restoring replaces the current local data; export a backup first. CSV files are for reporting and cannot be restored into WealthNest.
 
-Backup JSON files can contain private financial information. Do not commit them to a public repository or include them in a GitHub Pages deployment. The PIN is not encryption, and downloaded backups are unencrypted. Local Auto Backup, when enabled, keeps a snapshot in the same browser only.
+Backup JSON files can contain private financial information. Do not commit them to a public repository or include them in a GitHub Pages deployment. The PIN is not encryption, and downloaded backups are unencrypted. WealthNest does not create automatic backup snapshots; use Device Backup to download or save a backup yourself. A snapshot created by an older version may remain in browser storage, but the current app does not read or update it.
 
 ## Valuations and projections
 
@@ -68,4 +68,4 @@ The suite uses Node.js’s built-in test runner (`node --test`).
 
 GitHub Pages must publish the static app files (`index.html`, `wealthnest-app.html`, `offline.html`, `manifest.webmanifest`, icons, `js/`, and `fonts/`). This app does not require `npm ci` or `npm run build`; the repository workflow should upload these static files as the Pages artifact. Never publish local backup JSON files.
 
-After publishing an update, open the hosted site online once so the service worker can install the new assets. Close existing app tabs, then reopen the installed PWA to let it activate the updated cache.
+The included GitHub Actions workflow stages only the app shell and required assets, then publishes that static directory. It deliberately excludes local backup JSON files. After publishing an update, open the hosted site online once so the service worker can install the new assets. Close existing app tabs, then reopen the installed PWA to let it activate the updated cache.
