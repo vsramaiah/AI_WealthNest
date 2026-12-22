@@ -12,6 +12,5 @@ test('registered WealthNest icons render locally and remain referenced by the ap
   assert.match(icon('category'), /<svg[^>]*viewBox="0 0 24 24"/);
   assert.match(icon('category'), /<rect/);
   assert.equal(icon('unknown'), '');
-  assert.match(ascendingLedger, /viewBox="0 0 192 192"/);
-  assert.match(ascendingLedger, /#232B38.*#00B86B.*#38D456.*#FF9500/);
+  assert.match(ascendingLedger, /src="wealthnest-logo\.png\?v=7"/);
 });

@@ -33,7 +33,8 @@ Then open `http://localhost:8000` (or the URL printed by the Windows server scri
 - `wealthnest-app.html` — app shell, styles, and screen containers.
 - `offline.html` — offline fallback page.
 - `js/app.js` — UI rendering, navigation, event handling, and local app state.
-- `js/icons.js` — shared inline SVG icon registry and brand mark.
+- `js/icons.js` — shared inline SVG icon registry and reference to the master brand artwork.
+- `wealthnest-logo.png` — master WealthNest logo artwork. `scripts/generate-icons.ps1` derives PWA, Apple touch, favicon SVG, and ICO assets from this image.
 - `js/calculations.js`, `js/category-fields.js`, `js/reminders.js` — calculation, form-field, and reminder utilities.
 - `js/backup.js`, `js/legacy-import.js`, `js/backup-folder.js` — backup, restore, export, and migration support.
 - `js/pwa.js`, `js/service-worker.js`, `service-worker.mjs` — install/update behavior, caching, and offline support.
@@ -66,6 +67,6 @@ The suite uses Node.js’s built-in test runner (`node --test`).
 
 ## GitHub Pages deployment
 
-GitHub Pages must publish the static app files (`index.html`, `wealthnest-app.html`, `offline.html`, `manifest.webmanifest`, icons, `js/`, and `fonts/`). This app does not require `npm ci` or `npm run build`; the repository workflow should upload these static files as the Pages artifact. Never publish local backup JSON files.
+GitHub Pages must publish the static app files (`index.html`, `wealthnest-app.html`, `offline.html`, `manifest.webmanifest`, logo and generated icons, `js/`, and `fonts/`). This app does not require `npm ci` or `npm run build`; the repository workflow should upload these static files as the Pages artifact. Never publish local backup JSON files.
 
 The included GitHub Actions workflow stages only the app shell and required assets, then publishes that static directory. It deliberately excludes local backup JSON files. After publishing an update, open the hosted site online once so the service worker can install the new assets. Close existing app tabs, then reopen the installed PWA to let it activate the updated cache.

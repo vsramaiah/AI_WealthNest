@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#00B86B"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon.svg?v=39"><title>WealthNest</title><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#00B86B"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon.svg?v=50"><title>WealthNest</title><style>
 @font-face{font-family:'Alata';src:url('fonts/Alata-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:'Instrument Sans';src:url('fonts/InstrumentSans-Variable.ttf') format('truetype');font-style:normal;font-weight:400 700;font-display:swap}
  :root{--surface:#F2F8F6;--surface-container-lowest:#FFFFFF;--surface-container-low:#F2F8F6;--surface-container:#D4E2DD;--primary:#00B86B;--sage:#38D456;--amber:#FF9500;--terracotta:#FF9500;--positive:#38D456;--success:#007A47;--cyan:#38D456;--cyan-text:#B45309;--on-surface:#232B38;--on-surface-variant:#464555;--outline-variant:#D4E2DD}
@@ -63,7 +63,7 @@ h3{font-size:14px}
 .header{padding:22px 26px}
 }
  .brand-mark{width:44px;height:44px;flex:none}
-.brand-mark svg{display:block;width:100%;height:100%}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
  :root{--on-primary:#FFFFFF;--primary-container:#CCFBF1;--on-primary-container:#B45309;--secondary:#007A47;--sage-green:#38D456;--success-container:#BFFFDA;--on-success-container:#007A47;--warm-amber:#FF9500;--warning:#FF9500;--warning-container:#CFFAFE;--on-warning-container:#232B38;--terracotta:#FF9500;--tertiary:#B45309;--tertiary-container:#CFFAFE;--on-tertiary-container:#B45309;--error:#BA1A1A}
 .card{border-radius:20px}
 .money{font-variant-numeric:tabular-nums}
@@ -75,8 +75,8 @@ h3{font-size:14px}
 .calendar-day.has-events{background:#CCFBF1;color:var(--primary);font-weight:400}
 .calendar-day small{font-size:9px}
  .header{position:static;background:#fff;border-bottom:1px solid var(--outline-variant);padding:12px 16px;gap:10px}
-.header .brand-mark{display:grid;width:40px;height:40px;flex:0 0 40px;place-items:center;overflow:hidden;border:1px solid var(--outline-variant);border-radius:14px;background:var(--surface)}
-.header .brand-mark svg{width:100%;height:100%}
+.header .brand-mark{display:grid;width:40px;height:40px;flex:0 0 40px;place-items:center;overflow:hidden;border:0;border-radius:0;background:transparent}
+.header .brand-mark img{width:100%;height:100%;object-fit:contain}
 .header:has(.brand-mark) h1{font-size:16px;font-weight:400}
 .header .sub{font-size:12px}
 .home-screen{padding-top:4px}
@@ -236,8 +236,8 @@ h1,h2,h3,.home-empty strong,.big,.home-total,.portfolio-group .money,.portfolio-
 .settings-row-icon{display:grid;box-sizing:border-box;place-items:center;width:40px;height:40px;flex:0 0 40px;border:1px solid #D4E2DD;border-radius:14px;background:#EDF7F5;color:#00B86B}
 .settings-row-icon .app-icon{width:22px;height:22px}
 .settings-about-brand{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid #D4E2DD}
-.settings-brand-mark{display:grid;box-sizing:border-box;place-items:center;width:40px;height:40px;flex:0 0 40px;overflow:hidden;border:1px solid #D4E2DD;border-radius:14px;background:#F2F8F6}
-.settings-brand-mark svg{width:100%;height:100%}
+.settings-brand-mark{display:grid;box-sizing:border-box;place-items:center;width:40px;height:40px;flex:0 0 40px;overflow:hidden;border:0;border-radius:0;background:transparent}
+.settings-brand-mark img{width:100%;height:100%;object-fit:contain}
 .settings-about-brand strong{display:block;color:#232B38;font:400 15px 'Alata','Instrument Sans',sans-serif}
 .settings-about-brand p{margin-top:4px;color:#464555;font:400 12px/1.45 'Instrument Sans',sans-serif}
 .settings-about-row{gap:10px}
@@ -317,8 +317,8 @@ h1,h2,h3,.home-empty strong,.big,.home-total,.portfolio-group .money,.portfolio-
 .welcome-context-pill>span,.welcome-preview-pill>span{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#38D456}
 .welcome-art{position:relative;display:grid;min-height:0;height:clamp(220px,34vh,300px);flex:0 0 auto;place-items:center;margin:2px 0 4px}
 .welcome-art-glow{position:absolute;z-index:0;width:min(78vw,300px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(178,237,242,.88),rgba(178,237,242,.3) 55%,transparent 72%);filter:blur(5px)}
-.welcome-ledger-card{position:relative;z-index:1;display:grid;width:clamp(148px,44vw,188px);aspect-ratio:1;place-items:center;border:1px solid #D4E2DD;border-radius:28px;background:#fff;box-shadow:0 16px 38px rgba(15,118,110,.12)}
-.welcome-ledger-card svg{width:68%;height:68%;border:1px solid #D4E2DD;border-radius:22px;box-shadow:0 4px 12px rgba(15,118,110,.08)}
+.welcome-ledger-card{position:relative;z-index:1;display:grid;width:clamp(148px,44vw,188px);aspect-ratio:1;place-items:center;border:0;border-radius:0;background:transparent;box-shadow:none}
+.welcome-ledger-card img{width:100%;height:100%;object-fit:contain}
 .welcome-preview-pill{position:absolute;z-index:2;top:clamp(13px,4vh,30px);left:max(0px,calc(50% - 144px));display:flex;width:118px;height:48px;align-items:center;gap:8px;padding:0 12px;border:1px solid #D4E2DD;border-radius:9999px;background:#fff;box-shadow:0 7px 20px rgba(11,28,48,.09)}
 .welcome-preview-pill>i{display:block;width:31px;height:5px;border-radius:999px;background:#D4E2DD}
 .welcome-preview-pill>i:last-child{position:absolute;left:29px;top:28px;width:42px;background:#EDF7F5}
@@ -763,6 +763,12 @@ body .activity-summary-top .activity-total-amount,body .activity-range,body .act
 .mutual-fund-group-main strong{overflow-wrap:anywhere}
 .mutual-fund-group-main span,.mutual-fund-group-total span{margin-top:4px;color:var(--on-surface-variant);font-size:12px}
 .mutual-fund-group-total{text-align:right;white-space:nowrap}
+.deposit-account-row[hidden]{display:none}
+.deposit-bank-accounts{padding:0;overflow:hidden}
+.deposit-account-search-wrap{padding-bottom:14px;border-bottom:1px solid #D4E2DD}
+.deposit-account-search{margin:12px 20px 0}
+.deposit-account-list{padding:0 16px}
+.deposit-account-row:first-child{margin-top:0}
 .mutual-fund-group-row>.app-icon{width:18px;height:18px;flex:none;color:var(--primary)}
 .mutual-fund-summary .money{margin:8px 0}
 .mutual-fund-transactions .line-main strong{font-weight:400}
@@ -909,6 +915,50 @@ body .activity-summary-top .activity-total-amount,body .activity-range,body .act
 .category-detail-heading h2,.stock-breakdown-card h2,.deposit-maturity-card h2,.yearly-contribution-card h2{color:#232B38;font:400 16px 'Alata','Instrument Sans',sans-serif}
 .category-detail-heading p{margin-top:3px;color:#464555;font:400 11px 'Instrument Sans',sans-serif}
 .stock-breakdown-card,.deposit-maturity-card,.yearly-contribution-card{padding:16px}
+.stock-breakdown-card{padding:0;overflow:hidden;border:1px solid #D4E2DD;border-radius:20px;background:#FFFFFF}
+.category-detail-card,.mutual-fund-summary,.mutual-fund-holdings,.mutual-fund-transactions,.deposit-maturity-card,.yearly-contribution-card{border:1px solid #D4E2DD;border-radius:20px;background:#FFFFFF;box-shadow:none}
+.portfolio-category-summary,.mutual-fund-summary,.stock-portfolio-summary{padding:20px;border:1px solid #D4E2DD;border-radius:20px;background:#FFFFFF;box-shadow:none}
+.mutual-fund-holdings,.mutual-fund-transactions{overflow:hidden}
+.mutual-fund-holdings,.mutual-fund-transactions,.category-detail-card,.deposit-maturity-card,.yearly-contribution-card{padding:16px}
+.mutual-fund-holdings>h2,.mutual-fund-transactions>h2,.category-detail-card>h2,.deposit-maturity-card>.category-detail-heading,.yearly-contribution-card>.category-detail-heading{margin:-16px -16px 12px;padding:14px 16px;border-bottom:1px solid #D4E2DD;border-radius:19px 19px 0 0;background:#EDF7F5;color:#232B38;font:400 17px 'Alata','Instrument Sans',sans-serif}
+.mutual-fund-holdings>h2,.mutual-fund-transactions>h2,.category-detail-card>h2{margin-top:-16px}
+.mutual-fund-group-row{padding:14px 0}
+.category-detail-card .line{padding:14px 0}
+.deposit-maturity-card,.yearly-contribution-card{overflow:hidden}
+.deposit-maturity-card>.category-detail-heading,.yearly-contribution-card>.category-detail-heading{margin-bottom:12px}
+.stock-portfolio-total{padding:4px 0 14px}
+.stock-portfolio-total-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#464555;font:400 13px 'Instrument Sans',sans-serif}
+.stock-portfolio-total>.money{display:block;margin:10px 0 14px;color:#232B38;font:400 30px 'Alata','Instrument Sans',sans-serif}
+.stock-portfolio-total-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stock-portfolio-total-tiles>div{display:grid;gap:4px;min-width:0;padding:11px 13px;border:1px solid #D4E2DD;border-radius:14px;background:#EDF7F5}
+.stock-portfolio-total-tiles span{color:#464555;font:400 12px 'Instrument Sans',sans-serif}
+.stock-portfolio-total-tiles strong{overflow:hidden;color:#232B38;font:400 15px 'Alata','Instrument Sans',sans-serif;text-overflow:ellipsis;white-space:nowrap}
+.stock-holdings-heading{margin:0;padding:14px 16px;border-bottom:1px solid #D4E2DD;background:#EDF7F5}
+.stock-holdings-heading h2{color:#232B38;font:400 17px 'Alata','Instrument Sans',sans-serif}
+.stock-holdings-heading p{margin-top:2px;color:#464555;font:400 12px 'Instrument Sans',sans-serif}
+.stock-holdings-search{display:flex;align-items:center;gap:9px;margin:12px 16px;padding:0 12px;min-height:42px;border:1px solid #D4E2DD;border-radius:999px;background:#F2F8F6;color:#464555}
+.stock-holdings-search .app-icon{width:18px;height:18px;flex:none}
+.stock-holdings-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#232B38;font:400 14px 'Instrument Sans',sans-serif}
+.stock-holdings-search input::placeholder{color:#707979}
+.stock-holding-list{margin:0;padding:0 16px}
+.stock-holding-item{padding:14px 0;border-top:1px solid #D4E2DD}
+.stock-holding-main{display:flex;align-items:center;gap:10px;width:100%;padding:0;border:0;background:transparent;text-align:left}
+.stock-holding-main>.badge{width:40px;height:40px;flex:0 0 40px;border-radius:14px}
+.stock-holding-main>.badge .app-icon{width:22px;height:22px}
+.stock-holding-name{display:grid;gap:2px;flex:1;min-width:0}
+.stock-holding-name strong{overflow:hidden;color:#232B38;font:400 14px 'Alata','Instrument Sans',sans-serif;text-overflow:ellipsis;white-space:nowrap}
+.stock-holding-name span{overflow:hidden;color:#464555;font:400 12px 'Instrument Sans',sans-serif;text-overflow:ellipsis;white-space:nowrap}
+.stock-holding-invested{display:grid;gap:2px;text-align:right}
+.stock-holding-invested strong{color:#232B38;font:400 15px 'Alata','Instrument Sans',sans-serif;white-space:nowrap}
+.stock-holding-invested span{color:#464555;font:400 11px 'Instrument Sans',sans-serif}
+.stock-holding-main>.app-icon{width:18px;height:18px;flex:none;color:#00B86B}
+.stock-holding-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px;padding:8px 0;border:1px solid #D4E2DD;border-radius:12px;background:#EDF7F5}
+.stock-holding-metrics>div{display:grid;justify-items:center;gap:2px}
+.stock-holding-metrics>div+div{border-left:1px solid #D4E2DD}
+.stock-holding-metrics span{color:#464555;font:400 11px 'Instrument Sans',sans-serif}
+.stock-holding-metrics strong{color:#232B38;font:400 13px 'Alata','Instrument Sans',sans-serif}
+.stock-holding-item[hidden]{display:none!important}
+.stock-holdings-no-results{padding:14px 16px}
 .stock-breakdown-totals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
 .stock-breakdown-totals>div{display:grid;gap:6px;min-width:0;padding:10px;border-radius:12px;background:#EDF7F5}
 .stock-breakdown-totals span{color:#464555;font:400 10px 'Instrument Sans',sans-serif}
@@ -919,6 +969,14 @@ body .activity-summary-top .activity-total-amount,body .activity-range,body .act
 .stock-detail-metrics>div{display:grid;gap:4px;padding:11px;border-radius:12px;background:#EDF7F5}
 .stock-detail-metrics span{color:#464555;font:400 11px 'Instrument Sans',sans-serif}
 .stock-detail-metrics strong{color:#232B38;font:400 14px 'Alata','Instrument Sans',sans-serif}
+.mf-detail-metrics{margin-top:0}
+.mf-detail-metrics>div:first-child strong{overflow-wrap:anywhere}
+.mf-detail-transactions-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-16px -16px 12px;padding:14px 16px;border-bottom:1px solid #D4E2DD;border-radius:19px 19px 0 0;background:#EDF7F5}
+.mf-detail-transactions-heading h2{margin:0;color:#232B38;font:400 17px 'Alata','Instrument Sans',sans-serif}
+.deposit-account-detail-metrics,.category-detail-metrics{margin-top:0}
+.deposit-account-detail-metrics>div:first-child strong{overflow-wrap:anywhere}
+.category-detail-metrics>div:first-child strong{overflow-wrap:anywhere}
+.category-detail-note{margin-top:10px;color:#464555;font:400 12px 'Instrument Sans',sans-serif}
 .stock-breakdown-note{margin-top:10px;color:#464555;font:400 11px/1.4 'Instrument Sans',sans-serif}
 .deposit-maturity-row{padding:12px 0;border-top:1px solid #D4E2DD}
 .deposit-maturity-top,.deposit-maturity-meta,.yearly-contribution-heading,.yearly-contribution-footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -964,6 +1022,33 @@ body .activity-summary-top .activity-total-amount,body .activity-range,body .act
 .portfolio-screen .card.portfolio-summary{background:#232B38;color:#FFFFFF;border-color:#232B38}
 .portfolio-screen .portfolio-summary .muted{color:rgba(255,255,255,.78)}
 .portfolio-screen .portfolio-summary .big{color:#FFFFFF}
+.mf-portfolio-summary{padding:20px}
+.mf-summary-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#464555;font:400 13px 'Instrument Sans',sans-serif}
+.mf-portfolio-summary .money.big{margin:10px 0 14px;color:#232B38;font:400 27px 'Alata','Instrument Sans',sans-serif}
+.mf-portfolio-holdings{padding:0;overflow:hidden}
+.mf-holdings-heading{padding:14px 16px;border-bottom:1px solid #D4E2DD;background:#EDF7F5}
+.mf-holdings-heading-count,.stock-holdings-heading-count{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mf-holdings-heading-count>div,.stock-holdings-heading-count>div{min-width:0}
+.mf-holdings-heading-count>.portfolio-group-count,.stock-holdings-heading-count>.portfolio-group-count{flex:none;padding:5px 10px;font-size:11px}
+.mf-holdings-heading h2{color:#232B38;font:400 17px 'Alata','Instrument Sans',sans-serif}
+.mf-holdings-heading p{margin-top:2px;color:#464555;font:400 12px 'Instrument Sans',sans-serif}
+.mf-holdings-search{margin:12px 16px}
+.mf-holding-list{padding:0 16px}
+.mf-holding-item{padding:14px 0;border-top:1px solid #D4E2DD}
+.mf-holding-item[hidden]{display:none!important}
+.mf-holding-item .mutual-fund-group-row{padding:0;border:0}
+.mf-holding-item .mutual-fund-group-row:hover{background:transparent}
+.mf-holding-item .mutual-fund-group-main strong{font:400 15px 'Alata','Instrument Sans',sans-serif}
+.mf-holding-item .mutual-fund-group-total strong{color:#232B38;font:400 16px 'Alata','Instrument Sans',sans-serif}
+.mf-holding-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px;padding:8px 0;border:1px solid #D4E2DD;border-radius:12px;background:#EDF7F5}
+.mf-holding-metrics>div{display:grid;justify-items:center;gap:2px}
+.mf-holding-metrics>div+div{border-left:1px solid #D4E2DD}
+.mf-holding-metrics span{color:#464555;font:400 11px 'Instrument Sans',sans-serif}
+.mf-holding-metrics strong{color:#232B38;font:400 13px 'Alata','Instrument Sans',sans-serif}
+.mf-holdings-no-results{padding:14px 0}
+.mutual-fund-holdings.deposit-bank-accounts{padding:0;overflow:hidden}
+.deposit-bank-accounts .mf-holdings-heading{margin:0}
+.deposit-account-search.mf-holdings-search{margin:12px 20px 0}
 </style>
-</head><body><div class="app"><header id="header" class="header"></header><main id="main" class="content"></main></div><nav id="nav" class="nav" aria-label="Main navigation"></nav><script type="module" src="js/app.js?v=255"></script><script type="module" src="js/pwa.js?v=3"></script></body></html>
+</head><body><div class="app"><header id="header" class="header"></header><main id="main" class="content"></main></div><nav id="nav" class="nav" aria-label="Main navigation"></nav><script type="module" src="js/app.js?v=306"></script><script type="module" src="js/pwa.js?v=3"></script></body></html>
 

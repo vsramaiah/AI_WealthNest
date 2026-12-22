@@ -1,5 +1,5 @@
-// Shared vector mark; geometry matches the favicon and raster assets.
-export const ascendingLedger = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="67" fill="#F2F8F6"/><rect x="30" y="125" width="78" height="17" rx="8.5" fill="#232B38"/><rect x="49" y="100" width="78" height="17" rx="8.5" fill="#00B86B"/><rect x="68" y="75" width="78" height="17" rx="8.5" fill="#38D456"/><circle cx="107" cy="59" r="12" fill="#FF9500"/></svg>`;
+// Shared WealthNest brand image, using the exact approved app artwork.
+export const ascendingLedger = '<img src="wealthnest-logo.png?v=7" alt="" aria-hidden="true">';
 
 // All interface icons are self-contained, so they also render offline.
 export const iconPaths = Object.freeze({

@@ -66,18 +66,17 @@ export function entryAmounts(entry) {
     const hasBasis = entry.basisRemoved != null && entry.basisRemoved !== '';
     const hasValueRemoved = entry.valueRemoved != null && entry.valueRemoved !== '';
     const isCostBasedSale = ['Stocks','Mutual Fund'].includes(entry.category);
-    const value = isCostBasedSale ? basis : (hasValueRemoved ? Number(entry.valueRemoved) : NaN);
+    const isPpfWithdrawal = entry.category === 'PPF' && entry.type === 'Withdrawal';
+    const value = isCostBasedSale ? basis : isPpfWithdrawal ? Number(entry.amount) : (hasValueRemoved ? Number(entry.valueRemoved) : NaN);
     return {
       invested: Number.isFinite(basis) && hasBasis ? -basis : 0,
       value: Number.isFinite(value) ? -value : 0,
-      incomplete: Boolean(entry.amountNeedsReview) || !hasBasis || (!isCostBasedSale && !hasValueRemoved),
+      incomplete: Boolean(entry.amountNeedsReview) || !hasBasis || (!isCostBasedSale && !isPpfWithdrawal && !hasValueRemoved),
     };
   }
-  // Recurring Deposit entries are transaction records. Their Current Value
-  // fields may contain cumulative account balance snapshots, so adding those
-  // snapshots would count the same balance repeatedly. Use transaction
-  // amounts for deposits and logged interest instead.
-  if (entry.category === 'Recurring Deposit') {
+  // PPF balance is derived from its recorded cash flows: deposits and
+  // credited interest increase it, while the withdrawal branch above reduces it.
+  if (entry.category === 'PPF') {
     const amount = Number(entry.amount) || 0;
     return {
       invested: entry.type === 'Interest' ? 0 : amount,
@@ -85,10 +84,12 @@ export function entryAmounts(entry) {
       incomplete: Boolean(entry.amountNeedsReview),
     };
   }
+  // Amount is the transaction flow, not a current valuation. Only include a
+  // holding value when the user entered one explicitly.
   if (entry.type === 'Interest' || entry.type === 'Dividends' || entry.type === 'Dividend' || entry.type === 'Rent') {
-    return { invested: 0, value: Number(entry.value ?? entry.amount) || 0, incomplete: Boolean(entry.amountNeedsReview) };
+    return { invested: 0, value: entry.valueNeedsReview ? 0 : Number(entry.value) || 0, incomplete: Boolean(entry.amountNeedsReview) };
   }
-  return { invested: Number(entry.amount) || 0, value: Number(entry.value ?? entry.amount) || 0, incomplete: Boolean(entry.amountNeedsReview) };
+  return { invested: Number(entry.amount) || 0, value: entry.valueNeedsReview ? 0 : Number(entry.value) || 0, incomplete: Boolean(entry.amountNeedsReview) };
 }
 
 export function sumEntries(entries) {
