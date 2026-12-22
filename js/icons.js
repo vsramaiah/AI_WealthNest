@@ -1,5 +1,6 @@
 // Shared WealthNest brand image, using the exact approved app artwork.
-export const ascendingLedger = '<img src="wealthnest-logo.png?v=7" alt="" aria-hidden="true">';
+const wealthNestLogoUrl = new URL('../wealthnest-logo.png?v=8', import.meta.url).href;
+export const ascendingLedger = `<img src="${wealthNestLogoUrl}" alt="" aria-hidden="true">`;
 
 // All interface icons are self-contained, so they also render offline.
 export const iconPaths = Object.freeze({

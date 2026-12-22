@@ -1,6 +1,6 @@
 import { sumEntries, mutualFundFigures, calculateMutualFundTransaction, tradeAmount, depositProjection, epfContribution, calculateBasket, stockQuantities } from './calculations.js?v=10';
 
-import { ascendingLedger, icon } from './icons.js?v=107';
+import { ascendingLedger, icon } from './icons.js?v=108';
 
 import { nextDueDate } from './reminders.js';
 
