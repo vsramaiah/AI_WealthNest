@@ -1,5 +1,5 @@
 // Shared WealthNest brand image, using the exact approved app artwork.
-const wealthNestLogoUrl = new URL('../wealthnest-logo.png?v=8', import.meta.url).href;
+const wealthNestLogoUrl = new URL('../wealthnest-logo.png?v=9', import.meta.url).href;
 export const ascendingLedger = `<img src="${wealthNestLogoUrl}" alt="" aria-hidden="true">`;
 
 // All interface icons are self-contained, so they also render offline.
@@ -58,7 +58,7 @@ export const iconPaths = Object.freeze({
   category_real_estate:"<path d=\"M0 0h24v24H0z\" fill=\"none\" />\r\n\t<path fill=\"currentColor\" d=\"M21 6.5V14h-2V7.5L14 4L9 7.5V9H7V6.5l7-5zm-5.5.5h-1v1h1zm-2 0h-1v1h1zm2 2h-1v1h1zm-2 0h-1v1h1zm5.5 7h-2c0-1.2-.75-2.28-1.87-2.7L8.97 11H1v11h6v-1.44l7 1.94l8-2.5v-1c0-1.66-1.34-3-3-3M3 20v-7h2v7zm10.97.41L7 18.48V13h1.61l5.82 2.17c.34.13.57.46.57.83c0 0-1.99-.05-2.3-.15l-2.38-.79l-.63 1.9l2.38.79c.51.17 1.04.26 1.58.26H19c.39 0 .74.23.9.56z\" />",
 });
 
-export const iconViewBoxes = Object.freeze({ house:"0 0 16 16", pie_chart:"0 0 24 24", settings:"0 0 32 32", category_lic:"0 0 512 512", category_nps:"0 0 512 512" });
+const iconViewBoxes = Object.freeze({ house:"0 0 16 16", pie_chart:"0 0 24 24", settings:"0 0 32 32", category_lic:"0 0 512 512", category_nps:"0 0 512 512" });
 const filledIconNames = new Set(["house", "pie_chart", "settings", "table_view", "cloud_sync", "smartphone", "delete_forever", "filter_list", "database", "restore", "category_ppf"]);
 
 export function icon(name) {

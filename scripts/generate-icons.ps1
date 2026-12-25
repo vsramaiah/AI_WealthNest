@@ -24,7 +24,7 @@ foreach ($item in @(@('pwa-192.png',192),@('pwa-512.png',512),@('apple-touch-ico
   [System.IO.File]::WriteAllBytes((Join-Path $root $item[0]), (New-IconPng $item[1]))
 }
 
-$faviconPng = [Convert]::ToBase64String((New-IconPng 512))
+$faviconPng = [Convert]::ToBase64String((New-IconPng 64))
 $faviconSvg = "<svg xmlns=`"http://www.w3.org/2000/svg`" viewBox=`"0 0 512 512`"><image width=`"512`" height=`"512`" href=`"data:image/png;base64,$faviconPng`"/></svg>"
 [System.IO.File]::WriteAllText((Join-Path $root 'favicon.svg'), $faviconSvg, [System.Text.UTF8Encoding]::new($false))
 
